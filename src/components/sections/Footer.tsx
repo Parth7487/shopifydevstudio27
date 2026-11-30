@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { useSettings } from "../../hooks/useSettings";
+import OfficialLogo from "../OfficialLogo";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
