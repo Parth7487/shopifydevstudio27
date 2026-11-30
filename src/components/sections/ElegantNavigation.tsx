@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useSettings } from "../../hooks/useSettings";
 import { useTheme } from "../../contexts/ThemeContext";
 import BookingModal from "./CalendlyModal";
+import OfficialLogo from "../OfficialLogo";
 
 type Language = "en" | "es" | "fr";
 
@@ -134,7 +135,7 @@ const ElegantNavigation = memo(() => {
 
   const shrinkNav = scrollY > 100 && !isHovered && !isMobileMenuOpen;
   
-  const logoText = settings.footer.logo_text || "Dev Studio";
+  const logoText = settings.footer.logo_text || "Shopifydevstudio";
   const logoInitial = logoText.trim().charAt(0);
 
   return (
@@ -153,9 +154,9 @@ const ElegantNavigation = memo(() => {
             setIsLangOpen(false);
           }}
           animate={{
-            maxWidth: shrinkNav ? "150px" : "980px",
-            paddingLeft: shrinkNav ? "8px" : "16px",
-            paddingRight: shrinkNav ? "8px" : "16px",
+            maxWidth: shrinkNav ? "160px" : "1120px",
+            paddingLeft: shrinkNav ? "12px" : "clamp(14px, 2vw, 24px)",
+            paddingRight: shrinkNav ? "12px" : "clamp(14px, 2vw, 24px)",
             borderRadius: "9999px",
             backgroundColor: shrinkNav
               ? isDark
@@ -178,42 +179,27 @@ const ElegantNavigation = memo(() => {
           }`}
           style={{ height: "52px" }}
         >
-          {/* Layout Left: Logo */}
+          {/* Layout Left: Official Logo & Brand */}
           <div
             onClick={() => handleNavigation("hero", "Home")}
-            className="flex items-center gap-2 cursor-pointer group shrink-0"
+            className="flex items-center gap-2.5 cursor-pointer group shrink-0 select-none"
             id="nav-logo"
           >
-            {settings.footer.logo_type === "image" && settings.footer.logo_image ? (
-              <img
-                src={settings.footer.logo_image}
-                alt={logoText}
-                width="32"
-                height="32"
-                className="h-8 w-auto object-contain transition-all duration-300"
-              />
-            ) : (
-              <div
-                className={`w-8 h-8 rounded-full flex items-center justify-center font-serif font-bold text-sm tracking-tight transition-all duration-300 ${
-                  shrinkNav
-                    ? "bg-white/10 text-white"
-                    : isDark
-                      ? "bg-white/5 border border-white/10 text-white hover:scale-105"
-                      : "bg-[#1a1a1a]/5 border border-black/10 text-[#1a1a1a] hover:scale-105"
-                }`}
-              >
-                {logoInitial}
-              </div>
-            )}
+            <OfficialLogo
+              size={32}
+              customImage={settings.footer.logo_image}
+              altText={logoText}
+              fallbackInitial={logoInitial}
+            />
 
             <AnimatePresence>
-              {!(shrinkNav || (settings.footer.logo_type === "image" && !settings.footer.logo_text_with_image)) && (
+              {!shrinkNav && (
                 <motion.span
                   initial={{ opacity: 0, width: 0 }}
                   animate={{ opacity: 1, width: "auto" }}
                   exit={{ opacity: 0, width: 0 }}
-                  transition={{ duration: 0.3, ease: "easeInOut" }}
-                  className="font-serif italic font-bold text-xs tracking-widest uppercase hidden md:inline-block transition-colors group-hover:opacity-80 whitespace-nowrap"
+                  transition={{ duration: 0.25, ease: "easeInOut" }}
+                  className="font-semibold text-xs tracking-wider uppercase hidden lg:inline-block transition-colors group-hover:text-beige whitespace-nowrap overflow-hidden"
                 >
                   {logoText}
                 </motion.span>

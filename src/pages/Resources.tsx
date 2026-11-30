@@ -343,7 +343,7 @@ const Resources = () => {
   return (
     <div className="min-h-screen" style={{ backgroundColor: "var(--theme-bg)", color: "var(--theme-text)" }}>
       {/* Hero Header */}
-      <section className="pt-32 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <section className="pt-36 pb-16 sm:pt-40 lg:pt-44 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="text-center space-y-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

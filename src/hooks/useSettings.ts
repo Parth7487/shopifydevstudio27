@@ -278,15 +278,15 @@ export const DEFAULT_PARTNERS: PartnersContent = {
 export const DEFAULT_SETTINGS: SiteSettings = {
   footer: {
     copyright: "© 2026 Shopifydevstudio. All rights reserved.",
-    logo_text: "Dev Studio",
+    logo_text: "Shopifydevstudio",
     email: "shopifydevstudioo@gmail.com",
-    logo_type: "text",
-    logo_image: "",
+    logo_type: "image",
+    logo_image: "/favicon.svg",
     favicon: "",
     social_share_image: "",
     seo_title: "",
     seo_description: "",
-    logo_text_with_image: false,
+    logo_text_with_image: true,
     enable_splash_cursor: false
   },
   socials: {

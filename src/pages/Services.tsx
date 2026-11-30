@@ -172,7 +172,7 @@ const Services = () => {
   return (
     <div className="min-h-screen" style={{ backgroundColor: "var(--theme-bg)", color: "var(--theme-text)" }}>
       {/* Navigation */}
-      <section className="pt-24 pb-1 sm:pt-28 sm:pb-2 lg:pt-32 lg:pb-3 mobile-safe-padding text-center">
+      <section className="pt-36 pb-6 sm:pt-40 sm:pb-8 lg:pt-44 lg:pb-10 mobile-safe-padding text-center">
         <div className="max-w-4xl mx-auto w-full">
           <motion.h1
             initial="hidden"

@@ -23,31 +23,15 @@ const Footer = () => {
         >
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 mb-4">
             <div className="flex items-center space-x-3">
-              {settings.footer.logo_type === "image" && settings.footer.logo_image ? (
-                <>
-                  <img
-                    src={settings.footer.logo_image}
-                    alt={logoText}
-                    width="40"
-                    height="40"
-                    className="h-10 w-10 object-contain"
-                  />
-                  {settings.footer.logo_text_with_image && (
-                    <span className="theme-text font-semibold text-lg">
-                      {logoText}
-                    </span>
-                  )}
-                </>
-              ) : (
-                <>
-                  <div className="w-10 h-10 bg-beige rounded-lg flex items-center justify-center flex-shrink-0">
-                    <span className="text-black font-bold text-lg">{logoInitial}</span>
-                  </div>
-                  <span className="theme-text font-semibold text-lg">
-                    {logoText}
-                  </span>
-                </>
-              )}
+              <OfficialLogo
+                size={40}
+                customImage={settings.footer.logo_image}
+                altText={logoText}
+                fallbackInitial={logoInitial}
+              />
+              <span className="theme-text font-semibold text-lg tracking-tight">
+                {logoText}
+              </span>
             </div>
 
             <div className="bg-gradient-to-r from-beige/15 to-clay/15 border border-beige/30 rounded-lg p-4 w-full sm:w-fit">

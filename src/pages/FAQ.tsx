@@ -176,7 +176,7 @@ const FAQ = () => {
   return (
     <div className="min-h-screen" style={{ backgroundColor: "var(--theme-bg)", color: "var(--theme-text)" }}>
       {/* Hero Section */}
-      <section className="pt-32 pb-16 sm:pb-20 md:pb-24 px-4 sm:px-6 lg:px-8">
+      <section className="pt-36 pb-16 sm:pt-40 sm:pb-20 lg:pt-44 lg:pb-24 px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden"
           animate="visible"

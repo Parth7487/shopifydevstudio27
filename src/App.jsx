@@ -24,6 +24,7 @@ const Resources = lazy(() => import("./pages/Resources"));
 const Admin = lazy(() => import("./pages/Admin"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const FaviconExport = lazy(() => import("./pages/FaviconExport"));
+const SDSDesignSystem = lazy(() => import("./pages/SDSDesignSystem"));
 
 // Lazy load UI components to reduce bundle size
 const ScrollToTop = lazy(() => import("./components/ScrollToTop"));
@@ -148,6 +149,14 @@ const AnimatedRoutes = memo(() => {
               element={
                 <Suspense fallback={<MinimalLoader />}>
                   <PageTransition><Resources /></PageTransition>
+                </Suspense>
+              }
+            />
+            <Route
+              path="/design-system"
+              element={
+                <Suspense fallback={<MinimalLoader />}>
+                  <PageTransition><SDSDesignSystem /></PageTransition>
                 </Suspense>
               }
             />

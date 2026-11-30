@@ -231,7 +231,7 @@ const Process = () => {
     <div className="min-h-screen" style={{ backgroundColor: "var(--theme-bg)", color: "var(--theme-text)" }}>
       {/* Navigation */}
       {/* Header Section */}
-      <section className="pt-32 pb-16 px-4 sm:px-8 text-center">
+      <section className="pt-36 pb-16 sm:pt-40 lg:pt-44 px-4 sm:px-8 text-center">
         <div className="max-w-4xl mx-auto w-full">
           <motion.h1
             initial="hidden"
