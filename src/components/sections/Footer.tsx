@@ -25,7 +25,7 @@ const Footer = () => {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 mb-4">
             <div className="flex items-center space-x-3">
               <OfficialLogo
-                size={40}
+                size={44}
                 customImage={settings.footer.logo_image}
                 altText={logoText}
                 fallbackInitial={logoInitial}

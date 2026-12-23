@@ -186,7 +186,7 @@ const ElegantNavigation = memo(() => {
             id="nav-logo"
           >
             <OfficialLogo
-              size={32}
+              size={40}
               customImage={settings.footer.logo_image}
               altText={logoText}
               fallbackInitial={logoInitial}

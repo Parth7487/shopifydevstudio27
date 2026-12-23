@@ -9,7 +9,7 @@ interface OfficialLogoProps {
 }
 
 export const OfficialLogo: React.FC<OfficialLogoProps> = ({
-  size = 32,
+  size = 40,
   customImage,
   altText = "Shopifydevstudio Logo",
   fallbackInitial = "S",
